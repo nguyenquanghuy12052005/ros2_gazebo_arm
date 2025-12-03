@@ -1,0 +1,42 @@
+[0.045s] Invoking command in '/home/vboxuser/ros2_ws/build/mycobot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vboxuser/ros2_ws/src/mycobot_ros2/mycobot_bringup -DCMAKE_INSTALL_PREFIX=/home/vboxuser/ros2_ws/install/mycobot_bringup
+[0.138s] -- The C compiler identification is GNU 13.3.0
+[0.222s] -- The CXX compiler identification is GNU 13.3.0
+[0.257s] -- Detecting C compiler ABI info
+[0.413s] -- Detecting C compiler ABI info - done
+[0.429s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.429s] -- Detecting C compile features
+[0.429s] -- Detecting C compile features - done
+[0.442s] -- Detecting CXX compiler ABI info
+[0.598s] -- Detecting CXX compiler ABI info - done
+[0.606s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.606s] -- Detecting CXX compile features
+[0.608s] -- Detecting CXX compile features - done
+[0.613s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.808s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.943s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.078s] -- Added test 'lint_cmake' to check CMake code style
+[1.079s] -- Added test 'xmllint' to check XML markup files
+[1.081s] -- Configuring done (1.0s)
+[1.084s] -- Generating done (0.0s)
+[1.089s] -- Build files have been written to: /home/vboxuser/ros2_ws/build/mycobot_bringup
+[1.100s] Invoked command in '/home/vboxuser/ros2_ws/build/mycobot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vboxuser/ros2_ws/src/mycobot_ros2/mycobot_bringup -DCMAKE_INSTALL_PREFIX=/home/vboxuser/ros2_ws/install/mycobot_bringup
+[1.100s] Invoking command in '/home/vboxuser/ros2_ws/build/mycobot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/vboxuser/ros2_ws/build/mycobot_bringup -- -j6 -l6
+[1.202s] Invoked command in '/home/vboxuser/ros2_ws/build/mycobot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/vboxuser/ros2_ws/build/mycobot_bringup -- -j6 -l6
+[1.202s] Invoking command in '/home/vboxuser/ros2_ws/build/mycobot_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/vboxuser/ros2_ws/build/mycobot_bringup
+[1.215s] -- Install configuration: ""
+[1.216s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_bringup/share/ament_index/resource_index/package_run_dependencies/mycobot_bringup
+[1.216s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_bringup/share/ament_index/resource_index/parent_prefix_path/mycobot_bringup
+[1.216s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_bringup/share/mycobot_bringup/environment/ament_prefix_path.sh
+[1.216s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_bringup/share/mycobot_bringup/environment/ament_prefix_path.dsv
+[1.216s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_bringup/share/mycobot_bringup/environment/path.sh
+[1.216s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_bringup/share/mycobot_bringup/environment/path.dsv
+[1.216s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_bringup/share/mycobot_bringup/local_setup.bash
+[1.217s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_bringup/share/mycobot_bringup/local_setup.sh
+[1.217s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_bringup/share/mycobot_bringup/local_setup.zsh
+[1.218s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_bringup/share/mycobot_bringup/local_setup.dsv
+[1.218s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_bringup/share/mycobot_bringup/package.dsv
+[1.218s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_bringup/share/ament_index/resource_index/packages/mycobot_bringup
+[1.218s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_bringup/share/mycobot_bringup/cmake/mycobot_bringupConfig.cmake
+[1.218s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_bringup/share/mycobot_bringup/cmake/mycobot_bringupConfig-version.cmake
+[1.218s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_bringup/share/mycobot_bringup/package.xml
+[1.220s] Invoked command in '/home/vboxuser/ros2_ws/build/mycobot_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/vboxuser/ros2_ws/build/mycobot_bringup

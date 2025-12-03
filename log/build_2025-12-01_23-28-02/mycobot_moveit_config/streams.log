@@ -1,0 +1,11 @@
+[0.045s] Invoking command in '/home/vboxuser/ros2_ws/build/mycobot_moveit_config': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/vboxuser/ros2_ws/build/mycobot_moveit_config -- -j6 -l6
+[0.081s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.318s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.410s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.410s] -- Configured 'flake8' exclude dirs and/or files: 
+[0.410s] -- Added test 'lint_cmake' to check CMake code style
+[0.410s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.410s] -- Added test 'xmllint' to check XML markup files
+[0.410s] -- Configuring done (0.3s)
+[0.418s] -- Generating done (0.0s)
+[0.418s] -- Build files have been written to: /home/vboxuser/ros2_ws/build/mycobot_moveit_config

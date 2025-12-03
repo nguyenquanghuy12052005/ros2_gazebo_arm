@@ -1,0 +1,13 @@
+-- Install configuration: ""
+-- Up-to-date: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/mycobot_moveit_config/config
+-- Up-to-date: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/mycobot_moveit_config/config/mycobot_280
+-- Up-to-date: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/mycobot_moveit_config/config/mycobot_280/ros2_controllers.yaml
+-- Up-to-date: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/mycobot_moveit_config/config/mycobot_280/ros2_controllers_template.yaml
+-- Up-to-date: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/mycobot_moveit_config/launch
+-- Up-to-date: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/mycobot_moveit_config/launch/load_ros2_controllers.launch.py
+[31mCMake Error at cmake_install.cmake:46 (file):
+  file INSTALL cannot find
+  "/home/vboxuser/ros2_ws/src/mycobot_ros2/mycobot_moveit_config/rviz": No
+  such file or directory.
+
+[0m

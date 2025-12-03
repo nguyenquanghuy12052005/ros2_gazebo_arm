@@ -1,0 +1,195 @@
+[0.086s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.086s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x73bbef09c2c0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x73bbef07fb90>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x73bbef07fb90>>, mixin_verb=('build',))
+[0.115s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.116s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.116s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.116s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.116s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.116s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.116s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/vboxuser/ros2_ws/src/mycobot_ros2'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.116s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(mycobot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(mycobot_description) by extension 'ignore'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(mycobot_description) by extension 'ignore_ament_install'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(mycobot_description) by extensions ['colcon_pkg']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(mycobot_description) by extension 'colcon_pkg'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(mycobot_description) by extensions ['colcon_meta']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(mycobot_description) by extension 'colcon_meta'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(mycobot_description) by extensions ['ros']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(mycobot_description) by extension 'ros'
+[0.138s] DEBUG:colcon.colcon_core.package_identification:Package 'mycobot_description' with type 'ros.ament_cmake' and name 'mycobot_description'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(mycobot_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(mycobot_ros2) by extension 'ignore'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(mycobot_ros2) by extension 'ignore_ament_install'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(mycobot_ros2) by extensions ['colcon_pkg']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(mycobot_ros2) by extension 'colcon_pkg'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(mycobot_ros2) by extensions ['colcon_meta']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(mycobot_ros2) by extension 'colcon_meta'
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(mycobot_ros2) by extensions ['ros']
+[0.138s] Level 1:colcon.colcon_core.package_identification:_identify(mycobot_ros2) by extension 'ros'
+[0.139s] DEBUG:colcon.colcon_core.package_identification:Package 'mycobot_ros2' with type 'ros.ament_cmake' and name 'mycobot_ros2'
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.139s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.154s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.154s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.155s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/vboxuser/ros2_ws/install/myrobot_ros2' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.155s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/vboxuser/ros2_ws/install/myrobot_description' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.156s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/vboxuser/ros2_ws/install/myrobot_ros2' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.156s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/vboxuser/ros2_ws/install/myrobot_description' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[0.157s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 6 installed packages in /home/vboxuser/ros2_ws/install
+[0.158s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 371 installed packages in /opt/ros/jazzy
+[0.161s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'mycobot_description' build argument 'cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'mycobot_description' build argument 'cmake_target' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'mycobot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'mycobot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'mycobot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'mycobot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'mycobot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'mycobot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'mycobot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.206s] DEBUG:colcon.colcon_core.verb:Building package 'mycobot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description', 'merge_install': False, 'path': '/home/vboxuser/ros2_ws/src/mycobot_ros2/mycobot_description', 'symlink_install': False, 'test_result_base': None}
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'mycobot_ros2' build argument 'cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'mycobot_ros2' build argument 'cmake_target' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'mycobot_ros2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'mycobot_ros2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'mycobot_ros2' build argument 'cmake_clean_first' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'mycobot_ros2' build argument 'cmake_force_configure' from command line to 'False'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'mycobot_ros2' build argument 'ament_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'mycobot_ros2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.206s] Level 5:colcon.colcon_core.verb:set package 'mycobot_ros2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.206s] DEBUG:colcon.colcon_core.verb:Building package 'mycobot_ros2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_ros2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2', 'merge_install': False, 'path': '/home/vboxuser/ros2_ws/src/mycobot_ros2/mycobot_ros2', 'symlink_install': False, 'test_result_base': None}
+[0.206s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.208s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.209s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/vboxuser/ros2_ws/src/mycobot_ros2/mycobot_description' with build type 'ament_cmake'
+[0.209s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/vboxuser/ros2_ws/src/mycobot_ros2/mycobot_description'
+[0.213s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.213s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.213s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.232s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vboxuser/ros2_ws/src/mycobot_ros2/mycobot_description -DCMAKE_INSTALL_PREFIX=/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description
+[1.107s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vboxuser/ros2_ws/src/mycobot_ros2/mycobot_description -DCMAKE_INSTALL_PREFIX=/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description
+[1.107s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_description -- -j6 -l6
+[1.171s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_description -- -j6 -l6
+[1.184s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_description
+[1.275s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mycobot_description)
+[1.276s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_description
+[1.278s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description' for CMake module files
+[1.278s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description' for CMake config files
+[1.278s] Level 1:colcon.colcon_core.shell:create_environment_hook('mycobot_description', 'cmake_prefix_path')
+[1.279s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/share/mycobot_description/hook/cmake_prefix_path.ps1'
+[1.279s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/share/mycobot_description/hook/cmake_prefix_path.dsv'
+[1.279s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/share/mycobot_description/hook/cmake_prefix_path.sh'
+[1.280s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/bin'
+[1.280s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/lib/pkgconfig/mycobot_description.pc'
+[1.280s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/lib/python3.12/site-packages'
+[1.280s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/bin'
+[1.280s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/share/mycobot_description/package.ps1'
+[1.281s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/share/mycobot_description/package.dsv'
+[1.281s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/share/mycobot_description/package.sh'
+[1.282s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/share/mycobot_description/package.bash'
+[1.282s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/share/mycobot_description/package.zsh'
+[1.282s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/share/colcon-core/packages/mycobot_description)
+[1.283s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mycobot_description)
+[1.283s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description' for CMake module files
+[1.283s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description' for CMake config files
+[1.283s] Level 1:colcon.colcon_core.shell:create_environment_hook('mycobot_description', 'cmake_prefix_path')
+[1.284s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/share/mycobot_description/hook/cmake_prefix_path.ps1'
+[1.284s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/share/mycobot_description/hook/cmake_prefix_path.dsv'
+[1.284s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/share/mycobot_description/hook/cmake_prefix_path.sh'
+[1.285s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/bin'
+[1.285s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/lib/pkgconfig/mycobot_description.pc'
+[1.285s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/lib/python3.12/site-packages'
+[1.285s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/bin'
+[1.285s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/share/mycobot_description/package.ps1'
+[1.286s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/share/mycobot_description/package.dsv'
+[1.286s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/share/mycobot_description/package.sh'
+[1.287s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/share/mycobot_description/package.bash'
+[1.287s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/share/mycobot_description/package.zsh'
+[1.288s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description/share/colcon-core/packages/mycobot_description)
+[1.288s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/vboxuser/ros2_ws/src/mycobot_ros2/mycobot_ros2' with build type 'ament_cmake'
+[1.288s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/vboxuser/ros2_ws/src/mycobot_ros2/mycobot_ros2'
+[1.289s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.289s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.307s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_ros2': AMENT_PREFIX_PATH=/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description:/home/vboxuser/ros2_ws/install/myrobot_ros2:/home/vboxuser/ros2_ws/install/myrobot_description:/home/vboxuser/ros2_ws/install/mycobot_system_tests:/home/vboxuser/ros2_ws/install/mycobot_moveit_config:/home/vboxuser/ros2_ws/install/mycobot_gazebo:/home/vboxuser/ros2_ws/install/mycobot_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vboxuser/ros2_ws/src/mycobot_ros2/mycobot_ros2 -DCMAKE_INSTALL_PREFIX=/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2
+[2.173s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_ros2' returned '0': AMENT_PREFIX_PATH=/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description:/home/vboxuser/ros2_ws/install/myrobot_ros2:/home/vboxuser/ros2_ws/install/myrobot_description:/home/vboxuser/ros2_ws/install/mycobot_system_tests:/home/vboxuser/ros2_ws/install/mycobot_moveit_config:/home/vboxuser/ros2_ws/install/mycobot_gazebo:/home/vboxuser/ros2_ws/install/mycobot_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vboxuser/ros2_ws/src/mycobot_ros2/mycobot_ros2 -DCMAKE_INSTALL_PREFIX=/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2
+[2.175s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_ros2': AMENT_PREFIX_PATH=/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description:/home/vboxuser/ros2_ws/install/myrobot_ros2:/home/vboxuser/ros2_ws/install/myrobot_description:/home/vboxuser/ros2_ws/install/mycobot_system_tests:/home/vboxuser/ros2_ws/install/mycobot_moveit_config:/home/vboxuser/ros2_ws/install/mycobot_gazebo:/home/vboxuser/ros2_ws/install/mycobot_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_ros2 -- -j6 -l6
+[2.232s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_ros2' returned '0': AMENT_PREFIX_PATH=/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description:/home/vboxuser/ros2_ws/install/myrobot_ros2:/home/vboxuser/ros2_ws/install/myrobot_description:/home/vboxuser/ros2_ws/install/mycobot_system_tests:/home/vboxuser/ros2_ws/install/mycobot_moveit_config:/home/vboxuser/ros2_ws/install/mycobot_gazebo:/home/vboxuser/ros2_ws/install/mycobot_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_ros2 -- -j6 -l6
+[2.233s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_ros2': AMENT_PREFIX_PATH=/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description:/home/vboxuser/ros2_ws/install/myrobot_ros2:/home/vboxuser/ros2_ws/install/myrobot_description:/home/vboxuser/ros2_ws/install/mycobot_system_tests:/home/vboxuser/ros2_ws/install/mycobot_moveit_config:/home/vboxuser/ros2_ws/install/mycobot_gazebo:/home/vboxuser/ros2_ws/install/mycobot_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_ros2
+[2.247s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mycobot_ros2)
+[2.247s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2' for CMake module files
+[2.247s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_ros2' returned '0': AMENT_PREFIX_PATH=/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_description:/home/vboxuser/ros2_ws/install/myrobot_ros2:/home/vboxuser/ros2_ws/install/myrobot_description:/home/vboxuser/ros2_ws/install/mycobot_system_tests:/home/vboxuser/ros2_ws/install/mycobot_moveit_config:/home/vboxuser/ros2_ws/install/mycobot_gazebo:/home/vboxuser/ros2_ws/install/mycobot_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/vboxuser/ros2_ws/src/mycobot_ros2/build/mycobot_ros2
+[2.248s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2' for CMake config files
+[2.248s] Level 1:colcon.colcon_core.shell:create_environment_hook('mycobot_ros2', 'cmake_prefix_path')
+[2.248s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/share/mycobot_ros2/hook/cmake_prefix_path.ps1'
+[2.248s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/share/mycobot_ros2/hook/cmake_prefix_path.dsv'
+[2.249s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/share/mycobot_ros2/hook/cmake_prefix_path.sh'
+[2.249s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/bin'
+[2.249s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/lib/pkgconfig/mycobot_ros2.pc'
+[2.249s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/lib/python3.12/site-packages'
+[2.249s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/bin'
+[2.249s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/share/mycobot_ros2/package.ps1'
+[2.250s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/share/mycobot_ros2/package.dsv'
+[2.250s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/share/mycobot_ros2/package.sh'
+[2.251s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/share/mycobot_ros2/package.bash'
+[2.252s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/share/mycobot_ros2/package.zsh'
+[2.253s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/share/colcon-core/packages/mycobot_ros2)
+[2.254s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mycobot_ros2)
+[2.254s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2' for CMake module files
+[2.254s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2' for CMake config files
+[2.254s] Level 1:colcon.colcon_core.shell:create_environment_hook('mycobot_ros2', 'cmake_prefix_path')
+[2.254s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/share/mycobot_ros2/hook/cmake_prefix_path.ps1'
+[2.255s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/share/mycobot_ros2/hook/cmake_prefix_path.dsv'
+[2.255s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/share/mycobot_ros2/hook/cmake_prefix_path.sh'
+[2.256s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/bin'
+[2.256s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/lib/pkgconfig/mycobot_ros2.pc'
+[2.257s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/lib/python3.12/site-packages'
+[2.258s] Level 1:colcon.colcon_core.environment:checking '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/bin'
+[2.258s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/share/mycobot_ros2/package.ps1'
+[2.259s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/share/mycobot_ros2/package.dsv'
+[2.260s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/share/mycobot_ros2/package.sh'
+[2.260s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/share/mycobot_ros2/package.bash'
+[2.261s] INFO:colcon.colcon_core.shell:Creating package script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/share/mycobot_ros2/package.zsh'
+[2.262s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/vboxuser/ros2_ws/src/mycobot_ros2/install/mycobot_ros2/share/colcon-core/packages/mycobot_ros2)
+[2.263s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.263s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.263s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.263s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.273s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.273s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.273s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.299s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.300s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/local_setup.ps1'
+[2.301s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/_local_setup_util_ps1.py'
+[2.303s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/setup.ps1'
+[2.304s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/local_setup.sh'
+[2.304s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/_local_setup_util_sh.py'
+[2.305s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/setup.sh'
+[2.306s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/local_setup.bash'
+[2.306s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/setup.bash'
+[2.307s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/local_setup.zsh'
+[2.307s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/vboxuser/ros2_ws/src/mycobot_ros2/install/setup.zsh'

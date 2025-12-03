@@ -1,0 +1,42 @@
+[0.038s] Invoking command in '/home/vboxuser/ros2_ws/build/mycobot_moveit_config': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vboxuser/ros2_ws/src/mycobot_ros2/mycobot_moveit_config -DCMAKE_INSTALL_PREFIX=/home/vboxuser/ros2_ws/install/mycobot_moveit_config
+[0.123s] -- The C compiler identification is GNU 13.3.0
+[0.207s] -- The CXX compiler identification is GNU 13.3.0
+[0.241s] -- Detecting C compiler ABI info
+[0.401s] -- Detecting C compiler ABI info - done
+[0.406s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.407s] -- Detecting C compile features
+[0.408s] -- Detecting C compile features - done
+[0.424s] -- Detecting CXX compiler ABI info
+[0.573s] -- Detecting CXX compiler ABI info - done
+[0.581s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.582s] -- Detecting CXX compile features
+[0.582s] -- Detecting CXX compile features - done
+[0.585s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.763s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.906s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.033s] -- Added test 'lint_cmake' to check CMake code style
+[1.034s] -- Added test 'xmllint' to check XML markup files
+[1.035s] -- Configuring done (1.0s)
+[1.038s] -- Generating done (0.0s)
+[1.043s] -- Build files have been written to: /home/vboxuser/ros2_ws/build/mycobot_moveit_config
+[1.050s] Invoked command in '/home/vboxuser/ros2_ws/build/mycobot_moveit_config' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vboxuser/ros2_ws/src/mycobot_ros2/mycobot_moveit_config -DCMAKE_INSTALL_PREFIX=/home/vboxuser/ros2_ws/install/mycobot_moveit_config
+[1.052s] Invoking command in '/home/vboxuser/ros2_ws/build/mycobot_moveit_config': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/vboxuser/ros2_ws/build/mycobot_moveit_config -- -j6 -l6
+[1.119s] Invoked command in '/home/vboxuser/ros2_ws/build/mycobot_moveit_config' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/vboxuser/ros2_ws/build/mycobot_moveit_config -- -j6 -l6
+[1.120s] Invoking command in '/home/vboxuser/ros2_ws/build/mycobot_moveit_config': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/vboxuser/ros2_ws/build/mycobot_moveit_config
+[1.131s] -- Install configuration: ""
+[1.133s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/ament_index/resource_index/package_run_dependencies/mycobot_moveit_config
+[1.133s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/ament_index/resource_index/parent_prefix_path/mycobot_moveit_config
+[1.133s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/mycobot_moveit_config/environment/ament_prefix_path.sh
+[1.133s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/mycobot_moveit_config/environment/ament_prefix_path.dsv
+[1.133s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/mycobot_moveit_config/environment/path.sh
+[1.135s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/mycobot_moveit_config/environment/path.dsv
+[1.135s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/mycobot_moveit_config/local_setup.bash
+[1.135s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/mycobot_moveit_config/local_setup.sh
+[1.137s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/mycobot_moveit_config/local_setup.zsh
+[1.137s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/mycobot_moveit_config/local_setup.dsv
+[1.137s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/mycobot_moveit_config/package.dsv
+[1.138s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/ament_index/resource_index/packages/mycobot_moveit_config
+[1.138s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/mycobot_moveit_config/cmake/mycobot_moveit_configConfig.cmake
+[1.138s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/mycobot_moveit_config/cmake/mycobot_moveit_configConfig-version.cmake
+[1.138s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_moveit_config/share/mycobot_moveit_config/package.xml
+[1.145s] Invoked command in '/home/vboxuser/ros2_ws/build/mycobot_moveit_config' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/vboxuser/ros2_ws/build/mycobot_moveit_config

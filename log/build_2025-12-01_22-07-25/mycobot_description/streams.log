@@ -1,0 +1,85 @@
+[0.014s] Invoking command in '/home/vboxuser/ros2_ws/build/mycobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vboxuser/ros2_ws/src/mycobot_ros2/mycobot_description -DCMAKE_INSTALL_PREFIX=/home/vboxuser/ros2_ws/install/mycobot_description
+[0.100s] -- The C compiler identification is GNU 13.3.0
+[0.176s] -- The CXX compiler identification is GNU 13.3.0
+[0.200s] -- Detecting C compiler ABI info
+[0.348s] -- Detecting C compiler ABI info - done
+[0.348s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.348s] -- Detecting C compile features
+[0.348s] -- Detecting C compile features - done
+[0.361s] -- Detecting CXX compiler ABI info
+[0.499s] -- Detecting CXX compiler ABI info - done
+[0.510s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.510s] -- Detecting CXX compile features
+[0.510s] -- Detecting CXX compile features - done
+[0.515s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.685s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.793s] -- Found urdf_tutorial: 1.1.0 (/opt/ros/jazzy/share/urdf_tutorial/cmake)
+[0.795s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.912s] -- Added test 'lint_cmake' to check CMake code style
+[0.915s] -- Added test 'xmllint' to check XML markup files
+[0.917s] -- Configuring done (0.9s)
+[0.922s] -- Generating done (0.0s)
+[0.923s] -- Build files have been written to: /home/vboxuser/ros2_ws/build/mycobot_description
+[0.931s] Invoked command in '/home/vboxuser/ros2_ws/build/mycobot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/vboxuser/ros2_ws/src/mycobot_ros2/mycobot_description -DCMAKE_INSTALL_PREFIX=/home/vboxuser/ros2_ws/install/mycobot_description
+[0.933s] Invoking command in '/home/vboxuser/ros2_ws/build/mycobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/vboxuser/ros2_ws/build/mycobot_description -- -j6 -l6
+[0.988s] Invoked command in '/home/vboxuser/ros2_ws/build/mycobot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/vboxuser/ros2_ws/build/mycobot_description -- -j6 -l6
+[1.003s] Invoking command in '/home/vboxuser/ros2_ws/build/mycobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/vboxuser/ros2_ws/build/mycobot_description
+[1.014s] -- Install configuration: ""
+[1.014s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes
+[1.014s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/g_shape_base_v2_0
+[1.014s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/g_shape_base_v2_0/visual
+[1.014s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/g_shape_base_v2_0/visual/base_link.dae
+[1.022s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/mycobot_280
+[1.022s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/mycobot_280/visual
+[1.022s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/mycobot_280/visual/link4.dae
+[1.026s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/mycobot_280/visual/link2.dae
+[1.027s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/mycobot_280/visual/link4.png
+[1.027s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/mycobot_280/visual/link1.png
+[1.027s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/mycobot_280/visual/link7.png
+[1.027s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/mycobot_280/visual/suit_env.dae
+[1.036s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/mycobot_280/visual/link7.dae
+[1.038s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/mycobot_280/visual/link5.png
+[1.048s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/mycobot_280/visual/link6.dae
+[1.048s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/mycobot_280/visual/link3.dae
+[1.048s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/mycobot_280/visual/link6.png
+[1.048s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/mycobot_280/visual/link3.png
+[1.048s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/mycobot_280/visual/link5.dae
+[1.048s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/mycobot_280/visual/link1.dae
+[1.055s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/mycobot_280/visual/link2.png
+[1.055s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/d435
+[1.055s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/d435/visual
+[1.056s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/d435/visual/d435.stl
+[1.067s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/adaptive_gripper
+[1.067s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/adaptive_gripper/visual
+[1.068s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/adaptive_gripper/visual/gripper_right3.dae
+[1.068s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/adaptive_gripper/visual/gripper_left1.dae
+[1.068s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/adaptive_gripper/visual/gripper_right2.dae
+[1.069s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/adaptive_gripper/visual/gripper_left2.dae
+[1.070s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/adaptive_gripper/visual/gripper_base.dae
+[1.072s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/adaptive_gripper/visual/gripper_right1.dae
+[1.072s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/meshes/adaptive_gripper/visual/gripper_left3.dae
+[1.074s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/urdf
+[1.074s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/control
+[1.074s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mech
+[1.074s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mech/g_shape_base_v2_0.urdf.xacro
+[1.074s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mech/adaptive_gripper.urdf.xacro
+[1.074s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/mech/mycobot_280_arm.urdf.xacro
+[1.074s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/robots
+[1.075s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/robots/mycobot_280.urdf.xacro
+[1.075s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/urdf/sensors
+[1.075s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/ament_index/resource_index/package_run_dependencies/mycobot_description
+[1.075s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/ament_index/resource_index/parent_prefix_path/mycobot_description
+[1.075s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/environment/ament_prefix_path.sh
+[1.075s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/environment/ament_prefix_path.dsv
+[1.075s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/environment/path.sh
+[1.075s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/environment/path.dsv
+[1.076s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/local_setup.bash
+[1.076s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/local_setup.sh
+[1.076s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/local_setup.zsh
+[1.076s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/local_setup.dsv
+[1.076s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/package.dsv
+[1.076s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/ament_index/resource_index/packages/mycobot_description
+[1.076s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/cmake/mycobot_descriptionConfig.cmake
+[1.076s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/cmake/mycobot_descriptionConfig-version.cmake
+[1.076s] -- Installing: /home/vboxuser/ros2_ws/install/mycobot_description/share/mycobot_description/package.xml
+[1.079s] Invoked command in '/home/vboxuser/ros2_ws/build/mycobot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/vboxuser/ros2_ws/build/mycobot_description
