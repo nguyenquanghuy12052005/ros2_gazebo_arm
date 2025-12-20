@@ -1,3 +1,4 @@
+/home/vboxuser/ros2_ws/install/mycobot_system_tests/share/mycobot_system_tests/scripts/arm_keyboard_controller.py
 /home/vboxuser/ros2_ws/install/mycobot_system_tests/share/mycobot_system_tests/scripts/arm_gripper_loop_controller.py
 /home/vboxuser/ros2_ws/install/mycobot_system_tests/share/ament_index/resource_index/package_run_dependencies/mycobot_system_tests
 /home/vboxuser/ros2_ws/install/mycobot_system_tests/share/ament_index/resource_index/parent_prefix_path/mycobot_system_tests
